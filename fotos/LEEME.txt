@@ -1,0 +1,17 @@
+PON AQUÍ SUS FOTOS ❤
+====================
+
+La página busca estos nombres (puedes cambiarlos en js/config.js):
+
+  portada.jpg        → fondo de la portada (después de la pantalla inicial)
+  historia-1.jpg … historia-6.jpg  → una foto por cada recuerdo de la línea de tiempo
+  galeria-1.jpg … galeria-17.jpg    → las fotos del álbum
+  sorpresa.jpg       → la foto especial que aparece al abrir el sobre
+  final.jpg          → su mejor foto juntos (pantalla final)
+
+Consejos:
+  • Usa .jpg o .webp. Respeta mayúsculas y minúsculas: "Foto1.JPG" no es lo mismo que "foto1.jpg".
+  • Para que cargue rápido en el celular, reduce cada foto a unos 1600 px de ancho
+    (menos de 500 KB). Puedes usar https://squoosh.app (gratis, en el navegador).
+  • Las fotos actuales ya están comprimidas; los originales están en "Nueva carpeta (3)/fotos originales".
+  • Si una foto falta, la página muestra un recuadro "Aquí va una foto" con el nombre que espera.
